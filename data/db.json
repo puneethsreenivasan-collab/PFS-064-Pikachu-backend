@@ -1,0 +1,2532 @@
+{
+  "Users": [
+    {
+      "FullName": "Puneeth Sreenivasan C",
+      "UserName": "gfagfgsg",
+      "Email": "puneethsreenivasan@codegnan.com",
+      "PhoneNo": "svdafgd",
+      "Password": "sddgdtdtg",
+      "Gender": "",
+      "DateofBirth": "2026-12-09",
+      "Country": "USA",
+      "Address": "fsFDSFD",
+      "id": "0Bk6mjTmQtY"
+    }
+  ],
+  "productsCoverIMG": [
+    {
+      "productName": "Men T-Shirts",
+      "brand": "Unknown",
+      "category": "mens",
+      "subCategory": "T-Shirts",
+      "imgUrl": "https://constant.myntassets.com/pwa/assets/img/b2d6cb61-2796-46ba-b813-bf723c8fc27e1559216808945-Men-category-cards_01_tshirts.jpg",
+      "id": "IVqDaQdzm7s"
+    },
+    {
+      "productName": "Men Casual Shoes",
+      "brand": "Unknown",
+      "category": "mens",
+      "subCategory": "Casual Shoes",
+      "imgUrl": "https://constant.myntassets.com/pwa/assets/img/c05e6606-cd11-4d96-895c-b1b8defc2d871559216808925-Men-category-cards_03_casual_shoes.jpg",
+      "id": "dW84ZZAuO2s"
+    },
+    {
+      "productName": "Women T-Shirts",
+      "brand": "Unknown",
+      "category": "womens",
+      "subCategory": "T-Shirts",
+      "imgUrl": "https://constant.myntassets.com/pwa/assets/img/3fd040fc-431d-4060-9469-f0c11b7329121559216916380-women-category-cards_06_tshirts.jpg",
+      "id": "HoncvrYOccM"
+    },
+    {
+      "productName": "Men Trousers",
+      "brand": "Unknown",
+      "category": "mens",
+      "subCategory": "Trousers",
+      "imgUrl": "https://constant.myntassets.com/pwa/assets/img/f8262050-fe52-4390-98b8-21c634e09bae1559216808891-Men-category-cards_06_trousers.jpg",
+      "id": "dkGJX4XAkWU"
+    },
+    {
+      "productName": "Men Jeans",
+      "brand": "Unknown",
+      "category": "mens",
+      "subCategory": "Jeans",
+      "imgUrl": "https://constant.myntassets.com/pwa/assets/img/1f2ab0ea-e6a3-4efe-b248-cbec95a900161559216808913-Men-category-cards_04_jeans.jpg",
+      "id": "pbY7u2sZU4s"
+    },
+    {
+      "productName": "Women Kurtas",
+      "brand": "Unknown",
+      "category": "womens",
+      "subCategory": "Kurtas",
+      "imgUrl": "https://constant.myntassets.com/pwa/assets/img/6916789c-0e4e-4e70-860b-7bed6af846681559216916445-women-category-cards_01_kurtas.jpg",
+      "id": "RJyKY1lf3aw"
+    },
+    {
+      "productName": "Women Kurta Sets",
+      "brand": "Unknown",
+      "category": "womens",
+      "subCategory": "Kurta Sets",
+      "imgUrl": "https://constant.myntassets.com/pwa/assets/img/4d76fbbe-d72b-4df3-86f9-59e7152b66b51559216916400-women-category-cards_04_kurta_Sets.jpg",
+      "id": "3v2WTmnNC04"
+    },
+    {
+      "productName": "Product 14",
+      "brand": "Unknown",
+      "category": "womens",
+      "subCategory": "Fashion",
+      "imgUrl": "https://assets.myntassets.com/w_160,c_limit,fl_progressive,dpr_2.0/assets/images/2026/DECEMBER/3/8fee819e25cf4baa93db025623b8b920.jpg",
+      "id": "PpGUyRbBu7E"
+    },
+    {
+      "productName": "Product 15",
+      "brand": "Unknown",
+      "category": "mens",
+      "subCategory": "Fashion",
+      "imgUrl": "https://assets.myntassets.com/w_133,c_limit,fl_progressive,dpr_2.0/assets/images/2026/DECEMBER/1/0397575188db45bebe25ceac2b422774.png",
+      "id": "WnUC4RCZklI"
+    },
+    {
+      "productName": "Product 16",
+      "brand": "Unknown",
+      "category": "womens",
+      "subCategory": "Fashion",
+      "imgUrl": "https://assets.myntassets.com/f_webp,w_133,c_limit,fl_progressive,dpr_2.0/assets/images/2026/DECEMBER/1/7eff6d9926df43378873017c95ab1ea6.png",
+      "id": "vZ4ZoFYPbdM"
+    },
+    {
+      "productName": "Product 17",
+      "brand": "Unknown",
+      "category": "mens",
+      "subCategory": "Fashion",
+      "imgUrl": "https://assets.myntassets.com/w_133,c_limit,fl_progressive,dpr_2.0/assets/images/2026/DECEMBER/1/682311b0c38646ae8fb26c1348d17282.png",
+      "id": "e7IYaUiy9UE"
+    },
+    {
+      "productName": "Product 18",
+      "brand": "Unknown",
+      "category": "womens",
+      "subCategory": "Fashion",
+      "imgUrl": "https://assets.myntassets.com/w_133,c_limit,fl_progressive,dpr_2.0/assets/images/2026/DECEMBER/1/e7fff48d55b04ae6b4b3f02e69a8a6aa.png",
+      "id": "eQIDreud_BE"
+    },
+    {
+      "productName": "Product 19",
+      "brand": "Unknown",
+      "category": "mens",
+      "subCategory": "Fashion",
+      "imgUrl": "https://assets.myntassets.com/w_133,c_limit,fl_progressive,dpr_2.0/assets/images/2026/DECEMBER/1/0b9e760874be4bf8a97eb04f6d2f5a53.png",
+      "id": "b3ywK4ndHGY"
+    },
+    {
+      "productName": "Product 20",
+      "brand": "Unknown",
+      "category": "womens",
+      "subCategory": "Fashion",
+      "imgUrl": "https://assets.myntassets.com/w_133,c_limit,fl_progressive,dpr_2.0/assets/images/2026/DECEMBER/1/b05cab3c7ef7469c9fb6c4d6ee75c513.png",
+      "id": "qRUm0RHJvVE"
+    },
+    {
+      "productName": "Product 21",
+      "brand": "Unknown",
+      "category": "mens",
+      "subCategory": "Fashion",
+      "imgUrl": "https://assets.myntassets.com/w_133,c_limit,fl_progressive,dpr_2.0/assets/images/2026/DECEMBER/1/ce2d04ee72ff491b9e1ecf15d83560a9.png",
+      "id": "eXHll_vA4N8"
+    },
+    {
+      "productName": "Product 22",
+      "brand": "Unknown",
+      "category": "womens",
+      "subCategory": "Fashion",
+      "imgUrl": "https://assets.myntassets.com/w_133,c_limit,fl_progressive,dpr_2.0/assets/images/2026/DECEMBER/1/29a339d78a8c4b07b6135574267a80e3.png",
+      "id": "OwypbtpuCgI"
+    },
+    {
+      "productName": "Product 23",
+      "brand": "Unknown",
+      "category": "mens",
+      "subCategory": "Fashion",
+      "imgUrl": "https://assets.myntassets.com/w_133,c_limit,fl_progressive,dpr_2.0/assets/images/2026/DECEMBER/1/d6b1959c75674d57bca6691edee370c5.png",
+      "id": "MRXtgABBmp8"
+    },
+    {
+      "productName": "Product 24",
+      "brand": "Unknown",
+      "category": "mens",
+      "subCategory": "Fashion",
+      "imgUrl": "https://assets.myntassets.com/f_webp,w_133,c_limit,fl_progressive,dpr_2.0/assets/images/2026/DECEMBER/1/0b9e760874be4bf8a97eb04f6d2f5a53.png",
+      "id": "jIeZI30RdFc"
+    },
+    {
+      "productName": "Product 25",
+      "brand": "Unknown",
+      "category": "womens",
+      "subCategory": "Fashion",
+      "imgUrl": "https://assets.myntassets.com/f_webp,w_133,c_limit,fl_progressive,dpr_2.0/assets/images/2026/DECEMBER/1/5cb5151a239f4e43a0fe777f7c198cbe.png",
+      "id": "zEKia4BxiJI"
+    },
+    {
+      "productName": "Product 26",
+      "brand": "Unknown",
+      "category": "kids",
+      "subCategory": "Fashion",
+      "imgUrl": "https://assets.myntassets.com/w_133,c_limit,fl_progressive,dpr_2.0/assets/images/2026/DECEMBER/2/7300edec79944401adbea85294f2b9e6.png",
+      "id": "vLvnwDBApRQ"
+    },
+    {
+      "productName": "Product 27",
+      "brand": "Unknown",
+      "category": "mens",
+      "subCategory": "Fashion",
+      "imgUrl": "https://assets.myntassets.com/f_webp,w_133,c_limit,fl_progressive,dpr_2.0/assets/images/2026/DECEMBER/1/823e0f0bca7b4023ac34ea472c92b2ff.png",
+      "id": "bJ3XU-dL3v8"
+    },
+    {
+      "productName": "Product 28",
+      "brand": "Unknown",
+      "category": "womens",
+      "subCategory": "Fashion",
+      "imgUrl": "https://assets.myntassets.com/w_133,c_limit,fl_progressive,dpr_2.0/assets/images/2026/DECEMBER/2/519261f8d1414221a722133ef315aed0.png",
+      "id": "tpd5CXn2RHM"
+    },
+    {
+      "productName": "Product 29",
+      "brand": "Unknown",
+      "category": "mens",
+      "subCategory": "Fashion",
+      "imgUrl": "https://assets.myntassets.com/f_webp,w_133,c_limit,fl_progressive,dpr_2.0/assets/images/2026/DECEMBER/1/29a339d78a8c4b07b6135574267a80e3.png",
+      "id": "2sJKwSF6itY"
+    },
+    {
+      "productName": "Product 30",
+      "brand": "Unknown",
+      "category": "womens",
+      "subCategory": "Fashion",
+      "imgUrl": "https://assets.myntassets.com/f_webp,w_133,c_limit,fl_progressive,dpr_2.0/assets/images/2026/DECEMBER/1/ce2d04ee72ff491b9e1ecf15d83560a9.png",
+      "id": "ISqPr_YE1Rc"
+    },
+    {
+      "productName": "Product 31",
+      "brand": "Unknown",
+      "category": "mens",
+      "subCategory": "Fashion",
+      "imgUrl": "https://assets.myntassets.com/w_133,c_limit,fl_progressive,dpr_2.0/assets/images/2026/DECEMBER/1/22fcc069ad1b42748574966171da58ee.png",
+      "id": "XG591motQfY"
+    },
+    {
+      "productName": "Product 32",
+      "brand": "Unknown",
+      "category": "womens",
+      "subCategory": "Fashion",
+      "imgUrl": "https://assets.myntassets.com/w_133,c_limit,fl_progressive,dpr_2.0/assets/images/2026/DECEMBER/1/554f3b2f74924de08e7d64f2251c86da.png",
+      "id": "pXgC5MfpWPc"
+    },
+    {
+      "productName": "Product 33",
+      "brand": "Unknown",
+      "category": "mens",
+      "subCategory": "Fashion",
+      "imgUrl": "https://assets.myntassets.com/f_webp,w_133,c_limit,fl_progressive,dpr_2.0/assets/images/2026/DECEMBER/1/682311b0c38646ae8fb26c1348d17282.png",
+      "id": "g8ZPvAQCTVg"
+    },
+    {
+      "productName": "Product 34",
+      "brand": "Unknown",
+      "category": "womens",
+      "subCategory": "Fashion",
+      "imgUrl": "https://assets.myntassets.com/w_133,c_limit,fl_progressive,dpr_2.0/assets/images/2026/DECEMBER/1/5cb5151a239f4e43a0fe777f7c198cbe.png",
+      "id": "U9ij_uMHIcI"
+    },
+    {
+      "productName": "Product 35",
+      "brand": "Unknown",
+      "category": "kids",
+      "subCategory": "Fashion",
+      "imgUrl": "https://assets.myntassets.com/w_133,c_limit,fl_progressive,dpr_2.0/assets/images/2026/DECEMBER/1/30d1d54e834f46839a4405778d75370a.png",
+      "id": "4__mbYIIum4"
+    },
+    {
+      "productName": "Product 36",
+      "brand": "Unknown",
+      "category": "mens",
+      "subCategory": "Fashion",
+      "imgUrl": "https://assets.myntassets.com/f_webp,w_133,c_limit,fl_progressive,dpr_2.0/assets/images/2026/DECEMBER/3/1f324fb761304bb3b5cc832dba9666b0.png",
+      "id": "EW7yqKyHSLQ"
+    },
+    {
+      "productName": "Product 37",
+      "brand": "Unknown",
+      "category": "womens",
+      "subCategory": "Fashion",
+      "imgUrl": "https://assets.myntassets.com/f_webp,w_133,c_limit,fl_progressive,dpr_2.0/assets/images/2026/DECEMBER/2/2e58f4f922d34b53aea80a44ba0cd7a0.png",
+      "id": "E6vS_iaz6Ds"
+    },
+    {
+      "productName": "Product 38",
+      "brand": "Unknown",
+      "category": "womens",
+      "subCategory": "Fashion",
+      "imgUrl": "https://assets.myntassets.com/f_webp,w_133,c_limit,fl_progressive,dpr_2.0/assets/images/2026/DECEMBER/1/554f3b2f74924de08e7d64f2251c86da.png",
+      "id": "1KEX5Z1GMpU"
+    },
+    {
+      "productName": "Product 39",
+      "brand": "Unknown",
+      "category": "kids",
+      "subCategory": "Fashion",
+      "imgUrl": "https://assets.myntassets.com/f_webp,w_133,c_limit,fl_progressive,dpr_2.0/assets/images/2026/DECEMBER/1/3f11e8fae0b24c8d9c65d77e8766b89f.png",
+      "id": "_RX7JJHIeXM"
+    },
+    {
+      "productName": "Product 40",
+      "brand": "Unknown",
+      "category": "mens",
+      "subCategory": "Fashion",
+      "imgUrl": "https://assets.myntassets.com/f_webp,w_133,c_limit,fl_progressive,dpr_2.0/assets/images/2026/DECEMBER/1/30d1d54e834f46839a4405778d75370a.png",
+      "id": "1k-YiYwuJlc"
+    },
+    {
+      "productName": "Product 41",
+      "brand": "Unknown",
+      "category": "womens",
+      "subCategory": "Fashion",
+      "imgUrl": "https://assets.myntassets.com/f_webp,w_133,c_limit,fl_progressive,dpr_2.0/assets/images/2026/DECEMBER/1/22fcc069ad1b42748574966171da58ee.png",
+      "id": "7K_hoPwSBz4"
+    },
+    {
+      "productName": "Product 42",
+      "brand": "Unknown",
+      "category": "kids",
+      "subCategory": "Fashion",
+      "imgUrl": "https://assets.myntassets.com/f_webp,w_133,c_limit,fl_progressive,dpr_2.0/assets/images/2026/DECEMBER/2/c0ea4aace0224df9b12bd6daca1f9210.png",
+      "id": "xC75-_QGFBk"
+    },
+    {
+      "productName": "Product 43",
+      "brand": "Unknown",
+      "category": "beauty",
+      "subCategory": "Beauty Products",
+      "imgUrl": "https://assets.myntassets.com/f_webp,w_133,c_limit,fl_progressive,dpr_2.0/assets/images/2026/DECEMBER/3/6d39138dba6e48e78fa238ea1d436e05.png",
+      "id": "JmnY_6Q4G8M"
+    },
+    {
+      "productName": "Product 44",
+      "brand": "Unknown",
+      "category": "beauty",
+      "subCategory": "Beauty Products",
+      "imgUrl": "https://assets.myntassets.com/f_webp,w_133,c_limit,fl_progressive,dpr_2.0/assets/images/2026/DECEMBER/1/83c0109a95754d1993c17aa8212437d9.png",
+      "id": "bAToW4T0W8Q"
+    }
+  ],
+  "products": [
+    {
+      "productName": "Men T-Shirts",
+      "brand": "Unknown",
+      "category": "mens",
+      "subCategory": "T-Shirts",
+      "imgUrl": "https://constant.myntassets.com/pwa/assets/img/b2d6cb61-2796-46ba-b813-bf723c8fc27e1559216808945-Men-category-cards_01_tshirts.jpg",
+      "sizes": ["S", "M", "L", "XL", "XXL"],
+      "rating": 4.3,
+      "colors": ["Black", "White", "Navy Blue"],
+      "price": 799,
+      "discountPrice": 639,
+      "discount": 20,
+      "description": "Stylish t-shirts suitable for everyday and casual wear.",
+      "stock": 15,
+      "reviews": [
+        {
+          "reviewId": "REV-001-01",
+          "userName": "Rahul",
+          "rating": 5,
+          "title": "Good product",
+          "comment": "Good quality and comfortable to wear. Worth the price.",
+          "date": "2026-11-01",
+          "verifiedPurchase": true,
+          "helpfulCount": 0
+        },
+        {
+          "reviewId": "REV-001-02",
+          "userName": "Priya",
+          "rating": 4,
+          "title": "Value for money",
+          "comment": "The product looks nice and the quality is good. Happy with the purchase.",
+          "date": "2026-11-02",
+          "verifiedPurchase": true,
+          "helpfulCount": 1
+        },
+        {
+          "reviewId": "REV-001-03",
+          "userName": "Arjun",
+          "rating": 4,
+          "title": "Nice purchase",
+          "comment": "Decent product for daily use. The fit is comfortable.",
+          "date": "2026-11-03",
+          "verifiedPurchase": true,
+          "helpfulCount": 2
+        }
+      ],
+      "reviewCount": 3,
+      "id": "YbqqIVKlx9g"
+    },
+    {
+      "productName": "Men Casual Shoes",
+      "brand": "Unknown",
+      "category": "mens",
+      "subCategory": "Casual Shoes",
+      "imgUrl": "https://constant.myntassets.com/pwa/assets/img/c05e6606-cd11-4d96-895c-b1b8defc2d871559216808925-Men-category-cards_03_casual_shoes.jpg",
+      "sizes": ["6", "7", "8", "9", "10"],
+      "rating": 3.7,
+      "colors": ["White", "Black", "Grey"],
+      "price": 1699,
+      "discountPrice": 1274,
+      "discount": 25,
+      "description": "Comfortable casual shoes designed for everyday use.",
+      "stock": 22,
+      "reviews": [
+        {
+          "reviewId": "REV-002-01",
+          "userName": "Priya",
+          "rating": 4,
+          "title": "Good product",
+          "comment": "The product looks nice and the quality is good. Happy with the purchase.",
+          "date": "2026-11-04",
+          "verifiedPurchase": true,
+          "helpfulCount": 1
+        },
+        {
+          "reviewId": "REV-002-02",
+          "userName": "Arjun",
+          "rating": 4,
+          "title": "Value for money",
+          "comment": "Decent product for daily use. The fit is comfortable.",
+          "date": "2026-11-05",
+          "verifiedPurchase": true,
+          "helpfulCount": 2
+        },
+        {
+          "reviewId": "REV-002-03",
+          "userName": "Sneha",
+          "rating": 3,
+          "title": "Nice purchase",
+          "comment": "Looks good, but the material could be a little better.",
+          "date": "2026-11-06",
+          "verifiedPurchase": true,
+          "helpfulCount": 3
+        }
+      ],
+      "reviewCount": 3,
+      "id": "JAeI_qIfWlQ"
+    },
+    {
+      "productName": "Women T-Shirts",
+      "brand": "Unknown",
+      "category": "womens",
+      "subCategory": "T-Shirts",
+      "imgUrl": "https://constant.myntassets.com/pwa/assets/img/3fd040fc-431d-4060-9469-f0c11b7329121559216916380-women-category-cards_06_tshirts.jpg",
+      "sizes": ["S", "M", "L", "XL", "XXL"],
+      "rating": 4,
+      "colors": ["Pink", "White", "Blue"],
+      "price": 1099,
+      "discountPrice": 769,
+      "discount": 30,
+      "description": "Stylish t-shirts suitable for everyday and casual wear.",
+      "stock": 29,
+      "reviews": [
+        {
+          "reviewId": "REV-003-01",
+          "userName": "Arjun",
+          "rating": 4,
+          "title": "Good product",
+          "comment": "Decent product for daily use. The fit is comfortable.",
+          "date": "2026-11-07",
+          "verifiedPurchase": true,
+          "helpfulCount": 2
+        },
+        {
+          "reviewId": "REV-003-02",
+          "userName": "Sneha",
+          "rating": 3,
+          "title": "Value for money",
+          "comment": "Looks good, but the material could be a little better.",
+          "date": "2026-11-08",
+          "verifiedPurchase": true,
+          "helpfulCount": 3
+        },
+        {
+          "reviewId": "REV-003-03",
+          "userName": "Kiran",
+          "rating": 5,
+          "title": "Nice purchase",
+          "comment": "Nice product. The colour and overall finish are impressive.",
+          "date": "2026-11-09",
+          "verifiedPurchase": true,
+          "helpfulCount": 4
+        }
+      ],
+      "reviewCount": 3,
+      "id": "3zHqqUcAtF4"
+    },
+    {
+      "productName": "Men Trousers",
+      "brand": "Unknown",
+      "category": "mens",
+      "subCategory": "Trousers",
+      "imgUrl": "https://constant.myntassets.com/pwa/assets/img/f8262050-fe52-4390-98b8-21c634e09bae1559216808891-Men-category-cards_06_trousers.jpg",
+      "sizes": ["S", "M", "L", "XL", "XXL"],
+      "rating": 4.3,
+      "colors": ["Black", "Beige", "Olive"],
+      "price": 1249,
+      "discountPrice": 812,
+      "discount": 35,
+      "description": "Stylish trousers suitable for everyday and casual wear.",
+      "stock": 36,
+      "reviews": [
+        {
+          "reviewId": "REV-004-01",
+          "userName": "Sneha",
+          "rating": 3,
+          "title": "Good product",
+          "comment": "Looks good, but the material could be a little better.",
+          "date": "2026-11-10",
+          "verifiedPurchase": true,
+          "helpfulCount": 3
+        },
+        {
+          "reviewId": "REV-004-02",
+          "userName": "Kiran",
+          "rating": 5,
+          "title": "Value for money",
+          "comment": "Nice product. The colour and overall finish are impressive.",
+          "date": "2026-11-11",
+          "verifiedPurchase": true,
+          "helpfulCount": 4
+        },
+        {
+          "reviewId": "REV-004-03",
+          "userName": "Rahul",
+          "rating": 5,
+          "title": "Nice purchase",
+          "comment": "Good quality and comfortable to wear. Worth the price.",
+          "date": "2026-11-12",
+          "verifiedPurchase": true,
+          "helpfulCount": 5
+        }
+      ],
+      "reviewCount": 3,
+      "id": "CtVfW0R4Y3o"
+    },
+    {
+      "productName": "Men Jeans",
+      "brand": "Unknown",
+      "category": "mens",
+      "subCategory": "Jeans",
+      "imgUrl": "https://constant.myntassets.com/pwa/assets/img/1f2ab0ea-e6a3-4efe-b248-cbec95a900161559216808913-Men-category-cards_04_jeans.jpg",
+      "sizes": ["S", "M", "L", "XL", "XXL"],
+      "rating": 4.7,
+      "colors": ["Blue", "Black", "Grey"],
+      "price": 1399,
+      "discountPrice": 839,
+      "discount": 40,
+      "description": "Stylish jeans suitable for everyday and casual wear.",
+      "stock": 43,
+      "reviews": [
+        {
+          "reviewId": "REV-005-01",
+          "userName": "Kiran",
+          "rating": 5,
+          "title": "Good product",
+          "comment": "Nice product. The colour and overall finish are impressive.",
+          "date": "2026-11-13",
+          "verifiedPurchase": true,
+          "helpfulCount": 4
+        },
+        {
+          "reviewId": "REV-005-02",
+          "userName": "Rahul",
+          "rating": 5,
+          "title": "Value for money",
+          "comment": "Good quality and comfortable to wear. Worth the price.",
+          "date": "2026-11-14",
+          "verifiedPurchase": true,
+          "helpfulCount": 5
+        },
+        {
+          "reviewId": "REV-005-03",
+          "userName": "Priya",
+          "rating": 4,
+          "title": "Nice purchase",
+          "comment": "The product looks nice and the quality is good. Happy with the purchase.",
+          "date": "2026-11-15",
+          "verifiedPurchase": true,
+          "helpfulCount": 6
+        }
+      ],
+      "reviewCount": 3,
+      "id": "G9CmwC_v-2I"
+    },
+    {
+      "productName": "Women Kurtas",
+      "brand": "Unknown",
+      "category": "womens",
+      "subCategory": "Kurtas",
+      "imgUrl": "https://constant.myntassets.com/pwa/assets/img/6916789c-0e4e-4e70-860b-7bed6af846681559216916445-women-category-cards_01_kurtas.jpg",
+      "sizes": ["S", "M", "L", "XL", "XXL"],
+      "rating": 4.3,
+      "colors": ["Pink", "Yellow", "White"],
+      "price": 1549,
+      "discountPrice": 1239,
+      "discount": 20,
+      "description": "Stylish kurtas suitable for everyday and casual wear.",
+      "stock": 50,
+      "reviews": [
+        {
+          "reviewId": "REV-006-01",
+          "userName": "Rahul",
+          "rating": 5,
+          "title": "Good product",
+          "comment": "Good quality and comfortable to wear. Worth the price.",
+          "date": "2026-11-16",
+          "verifiedPurchase": true,
+          "helpfulCount": 5
+        },
+        {
+          "reviewId": "REV-006-02",
+          "userName": "Priya",
+          "rating": 4,
+          "title": "Value for money",
+          "comment": "The product looks nice and the quality is good. Happy with the purchase.",
+          "date": "2026-11-17",
+          "verifiedPurchase": true,
+          "helpfulCount": 6
+        },
+        {
+          "reviewId": "REV-006-03",
+          "userName": "Arjun",
+          "rating": 4,
+          "title": "Nice purchase",
+          "comment": "Decent product for daily use. The fit is comfortable.",
+          "date": "2026-11-18",
+          "verifiedPurchase": true,
+          "helpfulCount": 7
+        }
+      ],
+      "reviewCount": 3,
+      "id": "_SS5dTjZu2A"
+    },
+    {
+      "productName": "Women Kurta Sets",
+      "brand": "Unknown",
+      "category": "womens",
+      "subCategory": "Kurta Sets",
+      "imgUrl": "https://constant.myntassets.com/pwa/assets/img/4d76fbbe-d72b-4df3-86f9-59e7152b66b51559216916400-women-category-cards_04_kurta_Sets.jpg",
+      "sizes": ["S", "M", "L", "XL", "XXL"],
+      "rating": 3.7,
+      "colors": ["Maroon", "Green", "Pink"],
+      "price": 1699,
+      "discountPrice": 1274,
+      "discount": 25,
+      "description": "Stylish kurta sets suitable for everyday and casual wear.",
+      "stock": 57,
+      "reviews": [
+        {
+          "reviewId": "REV-007-01",
+          "userName": "Priya",
+          "rating": 4,
+          "title": "Good product",
+          "comment": "The product looks nice and the quality is good. Happy with the purchase.",
+          "date": "2026-11-19",
+          "verifiedPurchase": true,
+          "helpfulCount": 6
+        },
+        {
+          "reviewId": "REV-007-02",
+          "userName": "Arjun",
+          "rating": 4,
+          "title": "Value for money",
+          "comment": "Decent product for daily use. The fit is comfortable.",
+          "date": "2026-11-20",
+          "verifiedPurchase": true,
+          "helpfulCount": 7
+        },
+        {
+          "reviewId": "REV-007-03",
+          "userName": "Sneha",
+          "rating": 3,
+          "title": "Nice purchase",
+          "comment": "Looks good, but the material could be a little better.",
+          "date": "2026-11-21",
+          "verifiedPurchase": true,
+          "helpfulCount": 8
+        }
+      ],
+      "reviewCount": 3,
+      "id": "hjWIE25XL_8"
+    },
+    {
+      "productName": "Women Tops",
+      "brand": "Unknown",
+      "category": "womens",
+      "subCategory": "Tops",
+      "imgUrl": "https://assets.myntassets.com/pwa/assets/img/a876ce8c-5b1d-4b87-a5cd-626f20b8c1171559216916411-women-category-cards_03_tops.jpg",
+      "sizes": ["S", "M", "L", "XL", "XXL"],
+      "rating": 4,
+      "colors": ["Black", "White", "Lavender"],
+      "price": 799,
+      "discountPrice": 559,
+      "discount": 30,
+      "description": "Stylish tops suitable for everyday and casual wear.",
+      "stock": 64,
+      "reviews": [
+        {
+          "reviewId": "REV-008-01",
+          "userName": "Arjun",
+          "rating": 4,
+          "title": "Good product",
+          "comment": "Decent product for daily use. The fit is comfortable.",
+          "date": "2026-11-22",
+          "verifiedPurchase": true,
+          "helpfulCount": 7
+        },
+        {
+          "reviewId": "REV-008-02",
+          "userName": "Sneha",
+          "rating": 3,
+          "title": "Value for money",
+          "comment": "Looks good, but the material could be a little better.",
+          "date": "2026-11-23",
+          "verifiedPurchase": true,
+          "helpfulCount": 8
+        },
+        {
+          "reviewId": "REV-008-03",
+          "userName": "Kiran",
+          "rating": 5,
+          "title": "Nice purchase",
+          "comment": "Nice product. The colour and overall finish are impressive.",
+          "date": "2026-11-24",
+          "verifiedPurchase": true,
+          "helpfulCount": 9
+        }
+      ],
+      "reviewCount": 3,
+      "id": "LNKekqi-D_0"
+    },
+    {
+      "productName": "Men Shirts",
+      "brand": "Unknown",
+      "category": "mens",
+      "subCategory": "Shirts",
+      "imgUrl": "https://assets.myntassets.com/pwa/assets/img/3c637a0a-0cda-45a7-8ce8-5bb212d4b6411559216808935-Men-category-cards_02_shirts.jpg",
+      "sizes": ["S", "M", "L", "XL", "XXL"],
+      "rating": 4.3,
+      "colors": ["Blue", "White", "Black"],
+      "price": 949,
+      "discountPrice": 617,
+      "discount": 35,
+      "description": "Stylish shirts suitable for everyday and casual wear.",
+      "stock": 71,
+      "reviews": [
+        {
+          "reviewId": "REV-009-01",
+          "userName": "Sneha",
+          "rating": 3,
+          "title": "Good product",
+          "comment": "Looks good, but the material could be a little better.",
+          "date": "2026-11-25",
+          "verifiedPurchase": true,
+          "helpfulCount": 8
+        },
+        {
+          "reviewId": "REV-009-02",
+          "userName": "Kiran",
+          "rating": 5,
+          "title": "Value for money",
+          "comment": "Nice product. The colour and overall finish are impressive.",
+          "date": "2026-11-26",
+          "verifiedPurchase": true,
+          "helpfulCount": 9
+        },
+        {
+          "reviewId": "REV-009-03",
+          "userName": "Rahul",
+          "rating": 5,
+          "title": "Nice purchase",
+          "comment": "Good quality and comfortable to wear. Worth the price.",
+          "date": "2026-11-27",
+          "verifiedPurchase": true,
+          "helpfulCount": 10
+        }
+      ],
+      "reviewCount": 3,
+      "id": "mSkK2U1OAbw"
+    },
+    {
+      "productName": "Men Sports Shoes",
+      "brand": "Unknown",
+      "category": "mens",
+      "subCategory": "Sports Shoes",
+      "imgUrl": "https://assets.myntassets.com/pwa/assets/img/ac2715e2-b2e6-41a8-9f91-79ed52d5eacb1559216808902-Men-category-cards_05_sports_shoes.jpg",
+      "sizes": ["6", "7", "8", "9", "10"],
+      "rating": 4.7,
+      "colors": ["Black", "White", "Grey"],
+      "price": 2299,
+      "discountPrice": 1379,
+      "discount": 40,
+      "description": "Comfortable sports shoes designed for everyday use.",
+      "stock": 78,
+      "reviews": [
+        {
+          "reviewId": "REV-010-01",
+          "userName": "Kiran",
+          "rating": 5,
+          "title": "Good product",
+          "comment": "Nice product. The colour and overall finish are impressive.",
+          "date": "2026-11-28",
+          "verifiedPurchase": true,
+          "helpfulCount": 9
+        },
+        {
+          "reviewId": "REV-010-02",
+          "userName": "Rahul",
+          "rating": 5,
+          "title": "Value for money",
+          "comment": "Good quality and comfortable to wear. Worth the price.",
+          "date": "2026-11-01",
+          "verifiedPurchase": true,
+          "helpfulCount": 10
+        },
+        {
+          "reviewId": "REV-010-03",
+          "userName": "Priya",
+          "rating": 4,
+          "title": "Nice purchase",
+          "comment": "The product looks nice and the quality is good. Happy with the purchase.",
+          "date": "2026-11-02",
+          "verifiedPurchase": true,
+          "helpfulCount": 11
+        }
+      ],
+      "reviewCount": 3,
+      "id": "1PTJ-OfHDNc"
+    },
+    {
+      "productName": "Women Jeans",
+      "brand": "Unknown",
+      "category": "womens",
+      "subCategory": "Jeans",
+      "imgUrl": "https://constant.myntassets.com/pwa/assets/img/2a0ce60a-4d10-4e61-8c0a-f59f377213d51559216916390-women-category-cards_05_jeans.jpg",
+      "sizes": ["S", "M", "L", "XL", "XXL"],
+      "rating": 4.3,
+      "colors": ["Blue", "Black", "Light Blue"],
+      "price": 1249,
+      "discountPrice": 999,
+      "discount": 20,
+      "description": "Stylish jeans suitable for everyday and casual wear.",
+      "stock": 85,
+      "reviews": [
+        {
+          "reviewId": "REV-011-01",
+          "userName": "Rahul",
+          "rating": 5,
+          "title": "Good product",
+          "comment": "Good quality and comfortable to wear. Worth the price.",
+          "date": "2026-11-03",
+          "verifiedPurchase": true,
+          "helpfulCount": 10
+        },
+        {
+          "reviewId": "REV-011-02",
+          "userName": "Priya",
+          "rating": 4,
+          "title": "Value for money",
+          "comment": "The product looks nice and the quality is good. Happy with the purchase.",
+          "date": "2026-11-04",
+          "verifiedPurchase": true,
+          "helpfulCount": 11
+        },
+        {
+          "reviewId": "REV-011-03",
+          "userName": "Arjun",
+          "rating": 4,
+          "title": "Nice purchase",
+          "comment": "Decent product for daily use. The fit is comfortable.",
+          "date": "2026-11-05",
+          "verifiedPurchase": true,
+          "helpfulCount": 12
+        }
+      ],
+      "reviewCount": 3,
+      "id": "94XYjX2NPJI"
+    },
+    {
+      "productName": "Product 12",
+      "brand": "Unknown",
+      "category": "mens",
+      "subCategory": "Fashion",
+      "imgUrl": "https://assets.myntassets.com/f_webp,w_160,c_limit,fl_progressive,dpr_2.0/assets/images/2026/DECEMBER/3/488165d0ef4a4f2b9f347c5d413a83a3.jpg",
+      "sizes": ["S", "M", "L", "XL", "XXL"],
+      "rating": 3.7,
+      "colors": ["Black", "White", "Navy Blue"],
+      "price": 1399,
+      "discountPrice": 1049,
+      "discount": 25,
+      "description": "Stylish fashion suitable for everyday and casual wear.",
+      "stock": 92,
+      "reviews": [
+        {
+          "reviewId": "REV-012-01",
+          "userName": "Priya",
+          "rating": 4,
+          "title": "Good product",
+          "comment": "The product looks nice and the quality is good. Happy with the purchase.",
+          "date": "2026-11-06",
+          "verifiedPurchase": true,
+          "helpfulCount": 11
+        },
+        {
+          "reviewId": "REV-012-02",
+          "userName": "Arjun",
+          "rating": 4,
+          "title": "Value for money",
+          "comment": "Decent product for daily use. The fit is comfortable.",
+          "date": "2026-11-07",
+          "verifiedPurchase": true,
+          "helpfulCount": 12
+        },
+        {
+          "reviewId": "REV-012-03",
+          "userName": "Sneha",
+          "rating": 3,
+          "title": "Nice purchase",
+          "comment": "Looks good, but the material could be a little better.",
+          "date": "2026-11-08",
+          "verifiedPurchase": true,
+          "helpfulCount": 13
+        }
+      ],
+      "reviewCount": 3,
+      "id": "mMTKZSrg05c"
+    },
+    {
+      "productName": "Product 13",
+      "brand": "Unknown",
+      "category": "mens",
+      "subCategory": "Fashion",
+      "imgUrl": "https://assets.myntassets.com/w_160,c_limit,fl_progressive,dpr_2.0/assets/images/2026/DECEMBER/3/d2e52103ef244fe6be0abc95efbd147c.jpg",
+      "sizes": ["S", "M", "L", "XL", "XXL"],
+      "rating": 4,
+      "colors": ["White", "Black", "Grey"],
+      "price": 1549,
+      "discountPrice": 1084,
+      "discount": 30,
+      "description": "Stylish fashion suitable for everyday and casual wear.",
+      "stock": 99,
+      "reviews": [
+        {
+          "reviewId": "REV-013-01",
+          "userName": "Arjun",
+          "rating": 4,
+          "title": "Good product",
+          "comment": "Decent product for daily use. The fit is comfortable.",
+          "date": "2026-11-09",
+          "verifiedPurchase": true,
+          "helpfulCount": 12
+        },
+        {
+          "reviewId": "REV-013-02",
+          "userName": "Sneha",
+          "rating": 3,
+          "title": "Value for money",
+          "comment": "Looks good, but the material could be a little better.",
+          "date": "2026-11-10",
+          "verifiedPurchase": true,
+          "helpfulCount": 13
+        },
+        {
+          "reviewId": "REV-013-03",
+          "userName": "Kiran",
+          "rating": 5,
+          "title": "Nice purchase",
+          "comment": "Nice product. The colour and overall finish are impressive.",
+          "date": "2026-11-11",
+          "verifiedPurchase": true,
+          "helpfulCount": 14
+        }
+      ],
+      "reviewCount": 3,
+      "id": "cGOIXka0R3A"
+    },
+    {
+      "productName": "Product 14",
+      "brand": "Unknown",
+      "category": "womens",
+      "subCategory": "Fashion",
+      "imgUrl": "https://assets.myntassets.com/w_160,c_limit,fl_progressive,dpr_2.0/assets/images/2026/DECEMBER/3/8fee819e25cf4baa93db025623b8b920.jpg",
+      "sizes": ["S", "M", "L", "XL", "XXL"],
+      "rating": 4.3,
+      "colors": ["Pink", "White", "Blue"],
+      "price": 1699,
+      "discountPrice": 1104,
+      "discount": 35,
+      "description": "Stylish fashion suitable for everyday and casual wear.",
+      "stock": 20,
+      "reviews": [
+        {
+          "reviewId": "REV-014-01",
+          "userName": "Sneha",
+          "rating": 3,
+          "title": "Good product",
+          "comment": "Looks good, but the material could be a little better.",
+          "date": "2026-11-12",
+          "verifiedPurchase": true,
+          "helpfulCount": 13
+        },
+        {
+          "reviewId": "REV-014-02",
+          "userName": "Kiran",
+          "rating": 5,
+          "title": "Value for money",
+          "comment": "Nice product. The colour and overall finish are impressive.",
+          "date": "2026-11-13",
+          "verifiedPurchase": true,
+          "helpfulCount": 14
+        },
+        {
+          "reviewId": "REV-014-03",
+          "userName": "Rahul",
+          "rating": 5,
+          "title": "Nice purchase",
+          "comment": "Good quality and comfortable to wear. Worth the price.",
+          "date": "2026-11-14",
+          "verifiedPurchase": true,
+          "helpfulCount": 15
+        }
+      ],
+      "reviewCount": 3,
+      "id": "U3Xzh3_TqCY"
+    },
+    {
+      "productName": "Product 15",
+      "brand": "Unknown",
+      "category": "mens",
+      "subCategory": "Fashion",
+      "imgUrl": "https://assets.myntassets.com/w_133,c_limit,fl_progressive,dpr_2.0/assets/images/2026/DECEMBER/1/0397575188db45bebe25ceac2b422774.png",
+      "sizes": ["S", "M", "L", "XL", "XXL"],
+      "rating": 4.7,
+      "colors": ["Black", "Beige", "Olive"],
+      "price": 799,
+      "discountPrice": 479,
+      "discount": 40,
+      "description": "Stylish fashion suitable for everyday and casual wear.",
+      "stock": 27,
+      "reviews": [
+        {
+          "reviewId": "REV-015-01",
+          "userName": "Kiran",
+          "rating": 5,
+          "title": "Good product",
+          "comment": "Nice product. The colour and overall finish are impressive.",
+          "date": "2026-11-15",
+          "verifiedPurchase": true,
+          "helpfulCount": 14
+        },
+        {
+          "reviewId": "REV-015-02",
+          "userName": "Rahul",
+          "rating": 5,
+          "title": "Value for money",
+          "comment": "Good quality and comfortable to wear. Worth the price.",
+          "date": "2026-11-16",
+          "verifiedPurchase": true,
+          "helpfulCount": 15
+        },
+        {
+          "reviewId": "REV-015-03",
+          "userName": "Priya",
+          "rating": 4,
+          "title": "Nice purchase",
+          "comment": "The product looks nice and the quality is good. Happy with the purchase.",
+          "date": "2026-11-17",
+          "verifiedPurchase": true,
+          "helpfulCount": 16
+        }
+      ],
+      "reviewCount": 3,
+      "id": "oYME9-f_YiI"
+    },
+    {
+      "productName": "Product 16",
+      "brand": "Unknown",
+      "category": "womens",
+      "subCategory": "Fashion",
+      "imgUrl": "https://assets.myntassets.com/f_webp,w_133,c_limit,fl_progressive,dpr_2.0/assets/images/2026/DECEMBER/1/7eff6d9926df43378873017c95ab1ea6.png",
+      "sizes": ["S", "M", "L", "XL", "XXL"],
+      "rating": 4.3,
+      "colors": ["Blue", "Black", "Grey"],
+      "price": 949,
+      "discountPrice": 759,
+      "discount": 20,
+      "description": "Stylish fashion suitable for everyday and casual wear.",
+      "stock": 34,
+      "reviews": [
+        {
+          "reviewId": "REV-016-01",
+          "userName": "Rahul",
+          "rating": 5,
+          "title": "Good product",
+          "comment": "Good quality and comfortable to wear. Worth the price.",
+          "date": "2026-11-18",
+          "verifiedPurchase": true,
+          "helpfulCount": 15
+        },
+        {
+          "reviewId": "REV-016-02",
+          "userName": "Priya",
+          "rating": 4,
+          "title": "Value for money",
+          "comment": "The product looks nice and the quality is good. Happy with the purchase.",
+          "date": "2026-11-19",
+          "verifiedPurchase": true,
+          "helpfulCount": 16
+        },
+        {
+          "reviewId": "REV-016-03",
+          "userName": "Arjun",
+          "rating": 4,
+          "title": "Nice purchase",
+          "comment": "Decent product for daily use. The fit is comfortable.",
+          "date": "2026-11-20",
+          "verifiedPurchase": true,
+          "helpfulCount": 17
+        }
+      ],
+      "reviewCount": 3,
+      "id": "kU3MBHHzckU"
+    },
+    {
+      "productName": "Product 17",
+      "brand": "Unknown",
+      "category": "mens",
+      "subCategory": "Fashion",
+      "imgUrl": "https://assets.myntassets.com/w_133,c_limit,fl_progressive,dpr_2.0/assets/images/2026/DECEMBER/1/682311b0c38646ae8fb26c1348d17282.png",
+      "sizes": ["S", "M", "L", "XL", "XXL"],
+      "rating": 3.7,
+      "colors": ["Pink", "Yellow", "White"],
+      "price": 1099,
+      "discountPrice": 824,
+      "discount": 25,
+      "description": "Stylish fashion suitable for everyday and casual wear.",
+      "stock": 41,
+      "reviews": [
+        {
+          "reviewId": "REV-017-01",
+          "userName": "Priya",
+          "rating": 4,
+          "title": "Good product",
+          "comment": "The product looks nice and the quality is good. Happy with the purchase.",
+          "date": "2026-11-21",
+          "verifiedPurchase": true,
+          "helpfulCount": 16
+        },
+        {
+          "reviewId": "REV-017-02",
+          "userName": "Arjun",
+          "rating": 4,
+          "title": "Value for money",
+          "comment": "Decent product for daily use. The fit is comfortable.",
+          "date": "2026-11-22",
+          "verifiedPurchase": true,
+          "helpfulCount": 17
+        },
+        {
+          "reviewId": "REV-017-03",
+          "userName": "Sneha",
+          "rating": 3,
+          "title": "Nice purchase",
+          "comment": "Looks good, but the material could be a little better.",
+          "date": "2026-11-23",
+          "verifiedPurchase": true,
+          "helpfulCount": 0
+        }
+      ],
+      "reviewCount": 3,
+      "id": "nsGrc3XyGJA"
+    },
+    {
+      "productName": "Product 18",
+      "brand": "Unknown",
+      "category": "womens",
+      "subCategory": "Fashion",
+      "imgUrl": "https://assets.myntassets.com/w_133,c_limit,fl_progressive,dpr_2.0/assets/images/2026/DECEMBER/1/e7fff48d55b04ae6b4b3f02e69a8a6aa.png",
+      "sizes": ["S", "M", "L", "XL", "XXL"],
+      "rating": 4,
+      "colors": ["Maroon", "Green", "Pink"],
+      "price": 1249,
+      "discountPrice": 874,
+      "discount": 30,
+      "description": "Stylish fashion suitable for everyday and casual wear.",
+      "stock": 48,
+      "reviews": [
+        {
+          "reviewId": "REV-018-01",
+          "userName": "Arjun",
+          "rating": 4,
+          "title": "Good product",
+          "comment": "Decent product for daily use. The fit is comfortable.",
+          "date": "2026-11-24",
+          "verifiedPurchase": true,
+          "helpfulCount": 17
+        },
+        {
+          "reviewId": "REV-018-02",
+          "userName": "Sneha",
+          "rating": 3,
+          "title": "Value for money",
+          "comment": "Looks good, but the material could be a little better.",
+          "date": "2026-11-25",
+          "verifiedPurchase": true,
+          "helpfulCount": 0
+        },
+        {
+          "reviewId": "REV-018-03",
+          "userName": "Kiran",
+          "rating": 5,
+          "title": "Nice purchase",
+          "comment": "Nice product. The colour and overall finish are impressive.",
+          "date": "2026-11-26",
+          "verifiedPurchase": true,
+          "helpfulCount": 1
+        }
+      ],
+      "reviewCount": 3,
+      "id": "xHGI_-XFteQ"
+    },
+    {
+      "productName": "Product 19",
+      "brand": "Unknown",
+      "category": "mens",
+      "subCategory": "Fashion",
+      "imgUrl": "https://assets.myntassets.com/w_133,c_limit,fl_progressive,dpr_2.0/assets/images/2026/DECEMBER/1/0b9e760874be4bf8a97eb04f6d2f5a53.png",
+      "sizes": ["S", "M", "L", "XL", "XXL"],
+      "rating": 4.3,
+      "colors": ["Black", "White", "Lavender"],
+      "price": 1399,
+      "discountPrice": 909,
+      "discount": 35,
+      "description": "Stylish fashion suitable for everyday and casual wear.",
+      "stock": 55,
+      "reviews": [
+        {
+          "reviewId": "REV-019-01",
+          "userName": "Sneha",
+          "rating": 3,
+          "title": "Good product",
+          "comment": "Looks good, but the material could be a little better.",
+          "date": "2026-11-27",
+          "verifiedPurchase": true,
+          "helpfulCount": 0
+        },
+        {
+          "reviewId": "REV-019-02",
+          "userName": "Kiran",
+          "rating": 5,
+          "title": "Value for money",
+          "comment": "Nice product. The colour and overall finish are impressive.",
+          "date": "2026-11-28",
+          "verifiedPurchase": true,
+          "helpfulCount": 1
+        },
+        {
+          "reviewId": "REV-019-03",
+          "userName": "Rahul",
+          "rating": 5,
+          "title": "Nice purchase",
+          "comment": "Good quality and comfortable to wear. Worth the price.",
+          "date": "2026-11-01",
+          "verifiedPurchase": true,
+          "helpfulCount": 2
+        }
+      ],
+      "reviewCount": 3,
+      "id": "OgCC3_jLD5Q"
+    },
+    {
+      "productName": "Product 20",
+      "brand": "Unknown",
+      "category": "womens",
+      "subCategory": "Fashion",
+      "imgUrl": "https://assets.myntassets.com/w_133,c_limit,fl_progressive,dpr_2.0/assets/images/2026/DECEMBER/1/b05cab3c7ef7469c9fb6c4d6ee75c513.png",
+      "sizes": ["S", "M", "L", "XL", "XXL"],
+      "rating": 4.7,
+      "colors": ["Blue", "White", "Black"],
+      "price": 1549,
+      "discountPrice": 929,
+      "discount": 40,
+      "description": "Stylish fashion suitable for everyday and casual wear.",
+      "stock": 62,
+      "reviews": [
+        {
+          "reviewId": "REV-020-01",
+          "userName": "Kiran",
+          "rating": 5,
+          "title": "Good product",
+          "comment": "Nice product. The colour and overall finish are impressive.",
+          "date": "2026-11-02",
+          "verifiedPurchase": true,
+          "helpfulCount": 1
+        },
+        {
+          "reviewId": "REV-020-02",
+          "userName": "Rahul",
+          "rating": 5,
+          "title": "Value for money",
+          "comment": "Good quality and comfortable to wear. Worth the price.",
+          "date": "2026-11-03",
+          "verifiedPurchase": true,
+          "helpfulCount": 2
+        },
+        {
+          "reviewId": "REV-020-03",
+          "userName": "Priya",
+          "rating": 4,
+          "title": "Nice purchase",
+          "comment": "The product looks nice and the quality is good. Happy with the purchase.",
+          "date": "2026-11-04",
+          "verifiedPurchase": true,
+          "helpfulCount": 3
+        }
+      ],
+      "reviewCount": 3,
+      "id": "mL1mWXN02YM"
+    },
+    {
+      "productName": "Product 21",
+      "brand": "Unknown",
+      "category": "mens",
+      "subCategory": "Fashion",
+      "imgUrl": "https://assets.myntassets.com/w_133,c_limit,fl_progressive,dpr_2.0/assets/images/2026/DECEMBER/1/ce2d04ee72ff491b9e1ecf15d83560a9.png",
+      "sizes": ["S", "M", "L", "XL", "XXL"],
+      "rating": 4.3,
+      "colors": ["Black", "White", "Grey"],
+      "price": 1699,
+      "discountPrice": 1359,
+      "discount": 20,
+      "description": "Stylish fashion suitable for everyday and casual wear.",
+      "stock": 69,
+      "reviews": [
+        {
+          "reviewId": "REV-021-01",
+          "userName": "Rahul",
+          "rating": 5,
+          "title": "Good product",
+          "comment": "Good quality and comfortable to wear. Worth the price.",
+          "date": "2026-11-05",
+          "verifiedPurchase": true,
+          "helpfulCount": 2
+        },
+        {
+          "reviewId": "REV-021-02",
+          "userName": "Priya",
+          "rating": 4,
+          "title": "Value for money",
+          "comment": "The product looks nice and the quality is good. Happy with the purchase.",
+          "date": "2026-11-06",
+          "verifiedPurchase": true,
+          "helpfulCount": 3
+        },
+        {
+          "reviewId": "REV-021-03",
+          "userName": "Arjun",
+          "rating": 4,
+          "title": "Nice purchase",
+          "comment": "Decent product for daily use. The fit is comfortable.",
+          "date": "2026-11-07",
+          "verifiedPurchase": true,
+          "helpfulCount": 4
+        }
+      ],
+      "reviewCount": 3,
+      "id": "s_zunDtYrX0"
+    },
+    {
+      "productName": "Product 22",
+      "brand": "Unknown",
+      "category": "womens",
+      "subCategory": "Fashion",
+      "imgUrl": "https://assets.myntassets.com/w_133,c_limit,fl_progressive,dpr_2.0/assets/images/2026/DECEMBER/1/29a339d78a8c4b07b6135574267a80e3.png",
+      "sizes": ["S", "M", "L", "XL", "XXL"],
+      "rating": 3.7,
+      "colors": ["Blue", "Black", "Light Blue"],
+      "price": 799,
+      "discountPrice": 599,
+      "discount": 25,
+      "description": "Stylish fashion suitable for everyday and casual wear.",
+      "stock": 76,
+      "reviews": [
+        {
+          "reviewId": "REV-022-01",
+          "userName": "Priya",
+          "rating": 4,
+          "title": "Good product",
+          "comment": "The product looks nice and the quality is good. Happy with the purchase.",
+          "date": "2026-11-08",
+          "verifiedPurchase": true,
+          "helpfulCount": 3
+        },
+        {
+          "reviewId": "REV-022-02",
+          "userName": "Arjun",
+          "rating": 4,
+          "title": "Value for money",
+          "comment": "Decent product for daily use. The fit is comfortable.",
+          "date": "2026-11-09",
+          "verifiedPurchase": true,
+          "helpfulCount": 4
+        },
+        {
+          "reviewId": "REV-022-03",
+          "userName": "Sneha",
+          "rating": 3,
+          "title": "Nice purchase",
+          "comment": "Looks good, but the material could be a little better.",
+          "date": "2026-11-10",
+          "verifiedPurchase": true,
+          "helpfulCount": 5
+        }
+      ],
+      "reviewCount": 3,
+      "id": "dY44APHu308"
+    },
+    {
+      "productName": "Product 23",
+      "brand": "Unknown",
+      "category": "mens",
+      "subCategory": "Fashion",
+      "imgUrl": "https://assets.myntassets.com/w_133,c_limit,fl_progressive,dpr_2.0/assets/images/2026/DECEMBER/1/d6b1959c75674d57bca6691edee370c5.png",
+      "sizes": ["S", "M", "L", "XL", "XXL"],
+      "rating": 4,
+      "colors": ["Black", "White", "Navy Blue"],
+      "price": 949,
+      "discountPrice": 664,
+      "discount": 30,
+      "description": "Stylish fashion suitable for everyday and casual wear.",
+      "stock": 83,
+      "reviews": [
+        {
+          "reviewId": "REV-023-01",
+          "userName": "Arjun",
+          "rating": 4,
+          "title": "Good product",
+          "comment": "Decent product for daily use. The fit is comfortable.",
+          "date": "2026-11-11",
+          "verifiedPurchase": true,
+          "helpfulCount": 4
+        },
+        {
+          "reviewId": "REV-023-02",
+          "userName": "Sneha",
+          "rating": 3,
+          "title": "Value for money",
+          "comment": "Looks good, but the material could be a little better.",
+          "date": "2026-11-12",
+          "verifiedPurchase": true,
+          "helpfulCount": 5
+        },
+        {
+          "reviewId": "REV-023-03",
+          "userName": "Kiran",
+          "rating": 5,
+          "title": "Nice purchase",
+          "comment": "Nice product. The colour and overall finish are impressive.",
+          "date": "2026-11-13",
+          "verifiedPurchase": true,
+          "helpfulCount": 6
+        }
+      ],
+      "reviewCount": 3,
+      "id": "UzSa8RmXk3c"
+    },
+    {
+      "productName": "Product 24",
+      "brand": "Unknown",
+      "category": "mens",
+      "subCategory": "Fashion",
+      "imgUrl": "https://assets.myntassets.com/f_webp,w_133,c_limit,fl_progressive,dpr_2.0/assets/images/2026/DECEMBER/1/0b9e760874be4bf8a97eb04f6d2f5a53.png",
+      "sizes": ["S", "M", "L", "XL", "XXL"],
+      "rating": 4.3,
+      "colors": ["White", "Black", "Grey"],
+      "price": 1099,
+      "discountPrice": 714,
+      "discount": 35,
+      "description": "Stylish fashion suitable for everyday and casual wear.",
+      "stock": 90,
+      "reviews": [
+        {
+          "reviewId": "REV-024-01",
+          "userName": "Sneha",
+          "rating": 3,
+          "title": "Good product",
+          "comment": "Looks good, but the material could be a little better.",
+          "date": "2026-11-14",
+          "verifiedPurchase": true,
+          "helpfulCount": 5
+        },
+        {
+          "reviewId": "REV-024-02",
+          "userName": "Kiran",
+          "rating": 5,
+          "title": "Value for money",
+          "comment": "Nice product. The colour and overall finish are impressive.",
+          "date": "2026-11-15",
+          "verifiedPurchase": true,
+          "helpfulCount": 6
+        },
+        {
+          "reviewId": "REV-024-03",
+          "userName": "Rahul",
+          "rating": 5,
+          "title": "Nice purchase",
+          "comment": "Good quality and comfortable to wear. Worth the price.",
+          "date": "2026-11-16",
+          "verifiedPurchase": true,
+          "helpfulCount": 7
+        }
+      ],
+      "reviewCount": 3,
+      "id": "i4qcOd0aOVs"
+    },
+    {
+      "productName": "Product 25",
+      "brand": "Unknown",
+      "category": "womens",
+      "subCategory": "Fashion",
+      "imgUrl": "https://assets.myntassets.com/f_webp,w_133,c_limit,fl_progressive,dpr_2.0/assets/images/2026/DECEMBER/1/5cb5151a239f4e43a0fe777f7c198cbe.png",
+      "sizes": ["S", "M", "L", "XL", "XXL"],
+      "rating": 4.7,
+      "colors": ["Pink", "White", "Blue"],
+      "price": 1249,
+      "discountPrice": 749,
+      "discount": 40,
+      "description": "Stylish fashion suitable for everyday and casual wear.",
+      "stock": 97,
+      "reviews": [
+        {
+          "reviewId": "REV-025-01",
+          "userName": "Kiran",
+          "rating": 5,
+          "title": "Good product",
+          "comment": "Nice product. The colour and overall finish are impressive.",
+          "date": "2026-11-17",
+          "verifiedPurchase": true,
+          "helpfulCount": 6
+        },
+        {
+          "reviewId": "REV-025-02",
+          "userName": "Rahul",
+          "rating": 5,
+          "title": "Value for money",
+          "comment": "Good quality and comfortable to wear. Worth the price.",
+          "date": "2026-11-18",
+          "verifiedPurchase": true,
+          "helpfulCount": 7
+        },
+        {
+          "reviewId": "REV-025-03",
+          "userName": "Priya",
+          "rating": 4,
+          "title": "Nice purchase",
+          "comment": "The product looks nice and the quality is good. Happy with the purchase.",
+          "date": "2026-11-19",
+          "verifiedPurchase": true,
+          "helpfulCount": 8
+        }
+      ],
+      "reviewCount": 3,
+      "id": "Gtiz_QEenOo"
+    },
+    {
+      "productName": "Product 26",
+      "brand": "Unknown",
+      "category": "kids",
+      "subCategory": "Fashion",
+      "imgUrl": "https://assets.myntassets.com/w_133,c_limit,fl_progressive,dpr_2.0/assets/images/2026/DECEMBER/2/7300edec79944401adbea85294f2b9e6.png",
+      "sizes": ["2-3Y", "4-5Y", "6-7Y", "8-9Y"],
+      "rating": 4.3,
+      "colors": ["Black", "Beige", "Olive"],
+      "price": 599,
+      "discountPrice": 479,
+      "discount": 20,
+      "description": "Comfortable kids' fashion for everyday wear.",
+      "stock": 18,
+      "reviews": [
+        {
+          "reviewId": "REV-026-01",
+          "userName": "Rahul",
+          "rating": 5,
+          "title": "Good product",
+          "comment": "Good quality and comfortable to wear. Worth the price.",
+          "date": "2026-11-20",
+          "verifiedPurchase": true,
+          "helpfulCount": 7
+        },
+        {
+          "reviewId": "REV-026-02",
+          "userName": "Priya",
+          "rating": 4,
+          "title": "Value for money",
+          "comment": "The product looks nice and the quality is good. Happy with the purchase.",
+          "date": "2026-11-21",
+          "verifiedPurchase": true,
+          "helpfulCount": 8
+        },
+        {
+          "reviewId": "REV-026-03",
+          "userName": "Arjun",
+          "rating": 4,
+          "title": "Nice purchase",
+          "comment": "Decent product for daily use. The fit is comfortable.",
+          "date": "2026-11-22",
+          "verifiedPurchase": true,
+          "helpfulCount": 9
+        }
+      ],
+      "reviewCount": 3,
+      "id": "u7rrj9BVIPg"
+    },
+    {
+      "productName": "Product 27",
+      "brand": "Unknown",
+      "category": "mens",
+      "subCategory": "Fashion",
+      "imgUrl": "https://assets.myntassets.com/f_webp,w_133,c_limit,fl_progressive,dpr_2.0/assets/images/2026/DECEMBER/1/823e0f0bca7b4023ac34ea472c92b2ff.png",
+      "sizes": ["S", "M", "L", "XL", "XXL"],
+      "rating": 3.7,
+      "colors": ["Blue", "Black", "Grey"],
+      "price": 1549,
+      "discountPrice": 1162,
+      "discount": 25,
+      "description": "Stylish fashion suitable for everyday and casual wear.",
+      "stock": 25,
+      "reviews": [
+        {
+          "reviewId": "REV-027-01",
+          "userName": "Priya",
+          "rating": 4,
+          "title": "Good product",
+          "comment": "The product looks nice and the quality is good. Happy with the purchase.",
+          "date": "2026-11-23",
+          "verifiedPurchase": true,
+          "helpfulCount": 8
+        },
+        {
+          "reviewId": "REV-027-02",
+          "userName": "Arjun",
+          "rating": 4,
+          "title": "Value for money",
+          "comment": "Decent product for daily use. The fit is comfortable.",
+          "date": "2026-11-24",
+          "verifiedPurchase": true,
+          "helpfulCount": 9
+        },
+        {
+          "reviewId": "REV-027-03",
+          "userName": "Sneha",
+          "rating": 3,
+          "title": "Nice purchase",
+          "comment": "Looks good, but the material could be a little better.",
+          "date": "2026-11-25",
+          "verifiedPurchase": true,
+          "helpfulCount": 10
+        }
+      ],
+      "reviewCount": 3,
+      "id": "ouTgrReI3lM"
+    },
+    {
+      "productName": "Product 28",
+      "brand": "Unknown",
+      "category": "womens",
+      "subCategory": "Fashion",
+      "imgUrl": "https://assets.myntassets.com/w_133,c_limit,fl_progressive,dpr_2.0/assets/images/2026/DECEMBER/2/519261f8d1414221a722133ef315aed0.png",
+      "sizes": ["S", "M", "L", "XL", "XXL"],
+      "rating": 4,
+      "colors": ["Pink", "Yellow", "White"],
+      "price": 1699,
+      "discountPrice": 1189,
+      "discount": 30,
+      "description": "Stylish fashion suitable for everyday and casual wear.",
+      "stock": 32,
+      "reviews": [
+        {
+          "reviewId": "REV-028-01",
+          "userName": "Arjun",
+          "rating": 4,
+          "title": "Good product",
+          "comment": "Decent product for daily use. The fit is comfortable.",
+          "date": "2026-11-26",
+          "verifiedPurchase": true,
+          "helpfulCount": 9
+        },
+        {
+          "reviewId": "REV-028-02",
+          "userName": "Sneha",
+          "rating": 3,
+          "title": "Value for money",
+          "comment": "Looks good, but the material could be a little better.",
+          "date": "2026-11-27",
+          "verifiedPurchase": true,
+          "helpfulCount": 10
+        },
+        {
+          "reviewId": "REV-028-03",
+          "userName": "Kiran",
+          "rating": 5,
+          "title": "Nice purchase",
+          "comment": "Nice product. The colour and overall finish are impressive.",
+          "date": "2026-11-28",
+          "verifiedPurchase": true,
+          "helpfulCount": 11
+        }
+      ],
+      "reviewCount": 3,
+      "id": "-yQUx2qGEnk"
+    },
+    {
+      "productName": "Product 29",
+      "brand": "Unknown",
+      "category": "mens",
+      "subCategory": "Fashion",
+      "imgUrl": "https://assets.myntassets.com/f_webp,w_133,c_limit,fl_progressive,dpr_2.0/assets/images/2026/DECEMBER/1/29a339d78a8c4b07b6135574267a80e3.png",
+      "sizes": ["S", "M", "L", "XL", "XXL"],
+      "rating": 4.3,
+      "colors": ["Maroon", "Green", "Pink"],
+      "price": 799,
+      "discountPrice": 519,
+      "discount": 35,
+      "description": "Stylish fashion suitable for everyday and casual wear.",
+      "stock": 39,
+      "reviews": [
+        {
+          "reviewId": "REV-029-01",
+          "userName": "Sneha",
+          "rating": 3,
+          "title": "Good product",
+          "comment": "Looks good, but the material could be a little better.",
+          "date": "2026-11-01",
+          "verifiedPurchase": true,
+          "helpfulCount": 10
+        },
+        {
+          "reviewId": "REV-029-02",
+          "userName": "Kiran",
+          "rating": 5,
+          "title": "Value for money",
+          "comment": "Nice product. The colour and overall finish are impressive.",
+          "date": "2026-11-02",
+          "verifiedPurchase": true,
+          "helpfulCount": 11
+        },
+        {
+          "reviewId": "REV-029-03",
+          "userName": "Rahul",
+          "rating": 5,
+          "title": "Nice purchase",
+          "comment": "Good quality and comfortable to wear. Worth the price.",
+          "date": "2026-11-03",
+          "verifiedPurchase": true,
+          "helpfulCount": 12
+        }
+      ],
+      "reviewCount": 3,
+      "id": "YW4djtTyVoM"
+    },
+    {
+      "productName": "Product 30",
+      "brand": "Unknown",
+      "category": "womens",
+      "subCategory": "Fashion",
+      "imgUrl": "https://assets.myntassets.com/f_webp,w_133,c_limit,fl_progressive,dpr_2.0/assets/images/2026/DECEMBER/1/ce2d04ee72ff491b9e1ecf15d83560a9.png",
+      "sizes": ["S", "M", "L", "XL", "XXL"],
+      "rating": 4.7,
+      "colors": ["Black", "White", "Lavender"],
+      "price": 949,
+      "discountPrice": 569,
+      "discount": 40,
+      "description": "Stylish fashion suitable for everyday and casual wear.",
+      "stock": 46,
+      "reviews": [
+        {
+          "reviewId": "REV-030-01",
+          "userName": "Kiran",
+          "rating": 5,
+          "title": "Good product",
+          "comment": "Nice product. The colour and overall finish are impressive.",
+          "date": "2026-11-04",
+          "verifiedPurchase": true,
+          "helpfulCount": 11
+        },
+        {
+          "reviewId": "REV-030-02",
+          "userName": "Rahul",
+          "rating": 5,
+          "title": "Value for money",
+          "comment": "Good quality and comfortable to wear. Worth the price.",
+          "date": "2026-11-05",
+          "verifiedPurchase": true,
+          "helpfulCount": 12
+        },
+        {
+          "reviewId": "REV-030-03",
+          "userName": "Priya",
+          "rating": 4,
+          "title": "Nice purchase",
+          "comment": "The product looks nice and the quality is good. Happy with the purchase.",
+          "date": "2026-11-06",
+          "verifiedPurchase": true,
+          "helpfulCount": 13
+        }
+      ],
+      "reviewCount": 3,
+      "id": "AjUgKrJ5GAM"
+    },
+    {
+      "productName": "Product 31",
+      "brand": "Unknown",
+      "category": "mens",
+      "subCategory": "Fashion",
+      "imgUrl": "https://assets.myntassets.com/w_133,c_limit,fl_progressive,dpr_2.0/assets/images/2026/DECEMBER/1/22fcc069ad1b42748574966171da58ee.png",
+      "sizes": ["S", "M", "L", "XL", "XXL"],
+      "rating": 4.3,
+      "colors": ["Blue", "White", "Black"],
+      "price": 1099,
+      "discountPrice": 879,
+      "discount": 20,
+      "description": "Stylish fashion suitable for everyday and casual wear.",
+      "stock": 53,
+      "reviews": [
+        {
+          "reviewId": "REV-031-01",
+          "userName": "Rahul",
+          "rating": 5,
+          "title": "Good product",
+          "comment": "Good quality and comfortable to wear. Worth the price.",
+          "date": "2026-11-07",
+          "verifiedPurchase": true,
+          "helpfulCount": 12
+        },
+        {
+          "reviewId": "REV-031-02",
+          "userName": "Priya",
+          "rating": 4,
+          "title": "Value for money",
+          "comment": "The product looks nice and the quality is good. Happy with the purchase.",
+          "date": "2026-11-08",
+          "verifiedPurchase": true,
+          "helpfulCount": 13
+        },
+        {
+          "reviewId": "REV-031-03",
+          "userName": "Arjun",
+          "rating": 4,
+          "title": "Nice purchase",
+          "comment": "Decent product for daily use. The fit is comfortable.",
+          "date": "2026-11-09",
+          "verifiedPurchase": true,
+          "helpfulCount": 14
+        }
+      ],
+      "reviewCount": 3,
+      "id": "IOuB7yajym0"
+    },
+    {
+      "productName": "Product 32",
+      "brand": "Unknown",
+      "category": "womens",
+      "subCategory": "Fashion",
+      "imgUrl": "https://assets.myntassets.com/w_133,c_limit,fl_progressive,dpr_2.0/assets/images/2026/DECEMBER/1/554f3b2f74924de08e7d64f2251c86da.png",
+      "sizes": ["S", "M", "L", "XL", "XXL"],
+      "rating": 3.7,
+      "colors": ["Black", "White", "Grey"],
+      "price": 1249,
+      "discountPrice": 937,
+      "discount": 25,
+      "description": "Stylish fashion suitable for everyday and casual wear.",
+      "stock": 60,
+      "reviews": [
+        {
+          "reviewId": "REV-032-01",
+          "userName": "Priya",
+          "rating": 4,
+          "title": "Good product",
+          "comment": "The product looks nice and the quality is good. Happy with the purchase.",
+          "date": "2026-11-10",
+          "verifiedPurchase": true,
+          "helpfulCount": 13
+        },
+        {
+          "reviewId": "REV-032-02",
+          "userName": "Arjun",
+          "rating": 4,
+          "title": "Value for money",
+          "comment": "Decent product for daily use. The fit is comfortable.",
+          "date": "2026-11-11",
+          "verifiedPurchase": true,
+          "helpfulCount": 14
+        },
+        {
+          "reviewId": "REV-032-03",
+          "userName": "Sneha",
+          "rating": 3,
+          "title": "Nice purchase",
+          "comment": "Looks good, but the material could be a little better.",
+          "date": "2026-11-12",
+          "verifiedPurchase": true,
+          "helpfulCount": 15
+        }
+      ],
+      "reviewCount": 3,
+      "id": "6L7HlZ2fQjM"
+    },
+    {
+      "productName": "Product 33",
+      "brand": "Unknown",
+      "category": "mens",
+      "subCategory": "Fashion",
+      "imgUrl": "https://assets.myntassets.com/f_webp,w_133,c_limit,fl_progressive,dpr_2.0/assets/images/2026/DECEMBER/1/682311b0c38646ae8fb26c1348d17282.png",
+      "sizes": ["S", "M", "L", "XL", "XXL"],
+      "rating": 4,
+      "colors": ["Blue", "Black", "Light Blue"],
+      "price": 1399,
+      "discountPrice": 979,
+      "discount": 30,
+      "description": "Stylish fashion suitable for everyday and casual wear.",
+      "stock": 67,
+      "reviews": [
+        {
+          "reviewId": "REV-033-01",
+          "userName": "Arjun",
+          "rating": 4,
+          "title": "Good product",
+          "comment": "Decent product for daily use. The fit is comfortable.",
+          "date": "2026-11-13",
+          "verifiedPurchase": true,
+          "helpfulCount": 14
+        },
+        {
+          "reviewId": "REV-033-02",
+          "userName": "Sneha",
+          "rating": 3,
+          "title": "Value for money",
+          "comment": "Looks good, but the material could be a little better.",
+          "date": "2026-11-14",
+          "verifiedPurchase": true,
+          "helpfulCount": 15
+        },
+        {
+          "reviewId": "REV-033-03",
+          "userName": "Kiran",
+          "rating": 5,
+          "title": "Nice purchase",
+          "comment": "Nice product. The colour and overall finish are impressive.",
+          "date": "2026-11-15",
+          "verifiedPurchase": true,
+          "helpfulCount": 16
+        }
+      ],
+      "reviewCount": 3,
+      "id": "b0hoADNDwbU"
+    },
+    {
+      "productName": "Product 34",
+      "brand": "Unknown",
+      "category": "womens",
+      "subCategory": "Fashion",
+      "imgUrl": "https://assets.myntassets.com/w_133,c_limit,fl_progressive,dpr_2.0/assets/images/2026/DECEMBER/1/5cb5151a239f4e43a0fe777f7c198cbe.png",
+      "sizes": ["S", "M", "L", "XL", "XXL"],
+      "rating": 4.3,
+      "colors": ["Black", "White", "Navy Blue"],
+      "price": 1549,
+      "discountPrice": 1007,
+      "discount": 35,
+      "description": "Stylish fashion suitable for everyday and casual wear.",
+      "stock": 74,
+      "reviews": [
+        {
+          "reviewId": "REV-034-01",
+          "userName": "Sneha",
+          "rating": 3,
+          "title": "Good product",
+          "comment": "Looks good, but the material could be a little better.",
+          "date": "2026-11-16",
+          "verifiedPurchase": true,
+          "helpfulCount": 15
+        },
+        {
+          "reviewId": "REV-034-02",
+          "userName": "Kiran",
+          "rating": 5,
+          "title": "Value for money",
+          "comment": "Nice product. The colour and overall finish are impressive.",
+          "date": "2026-11-17",
+          "verifiedPurchase": true,
+          "helpfulCount": 16
+        },
+        {
+          "reviewId": "REV-034-03",
+          "userName": "Rahul",
+          "rating": 5,
+          "title": "Nice purchase",
+          "comment": "Good quality and comfortable to wear. Worth the price.",
+          "date": "2026-11-18",
+          "verifiedPurchase": true,
+          "helpfulCount": 17
+        }
+      ],
+      "reviewCount": 3,
+      "id": "kajbXPSLH70"
+    },
+    {
+      "productName": "Product 35",
+      "brand": "Unknown",
+      "category": "kids",
+      "subCategory": "Fashion",
+      "imgUrl": "https://assets.myntassets.com/w_133,c_limit,fl_progressive,dpr_2.0/assets/images/2026/DECEMBER/1/30d1d54e834f46839a4405778d75370a.png",
+      "sizes": ["2-3Y", "4-5Y", "6-7Y", "8-9Y"],
+      "rating": 4.7,
+      "colors": ["White", "Black", "Grey"],
+      "price": 999,
+      "discountPrice": 599,
+      "discount": 40,
+      "description": "Comfortable kids' fashion for everyday wear.",
+      "stock": 81,
+      "reviews": [
+        {
+          "reviewId": "REV-035-01",
+          "userName": "Kiran",
+          "rating": 5,
+          "title": "Good product",
+          "comment": "Nice product. The colour and overall finish are impressive.",
+          "date": "2026-11-19",
+          "verifiedPurchase": true,
+          "helpfulCount": 16
+        },
+        {
+          "reviewId": "REV-035-02",
+          "userName": "Rahul",
+          "rating": 5,
+          "title": "Value for money",
+          "comment": "Good quality and comfortable to wear. Worth the price.",
+          "date": "2026-11-20",
+          "verifiedPurchase": true,
+          "helpfulCount": 17
+        },
+        {
+          "reviewId": "REV-035-03",
+          "userName": "Priya",
+          "rating": 4,
+          "title": "Nice purchase",
+          "comment": "The product looks nice and the quality is good. Happy with the purchase.",
+          "date": "2026-11-21",
+          "verifiedPurchase": true,
+          "helpfulCount": 0
+        }
+      ],
+      "reviewCount": 3,
+      "id": "VPbKDa__3Y8"
+    },
+    {
+      "productName": "Product 36",
+      "brand": "Unknown",
+      "category": "mens",
+      "subCategory": "Fashion",
+      "imgUrl": "https://assets.myntassets.com/f_webp,w_133,c_limit,fl_progressive,dpr_2.0/assets/images/2026/DECEMBER/3/1f324fb761304bb3b5cc832dba9666b0.png",
+      "sizes": ["S", "M", "L", "XL", "XXL"],
+      "rating": 4.3,
+      "colors": ["Pink", "White", "Blue"],
+      "price": 799,
+      "discountPrice": 639,
+      "discount": 20,
+      "description": "Stylish fashion suitable for everyday and casual wear.",
+      "stock": 88,
+      "reviews": [
+        {
+          "reviewId": "REV-036-01",
+          "userName": "Rahul",
+          "rating": 5,
+          "title": "Good product",
+          "comment": "Good quality and comfortable to wear. Worth the price.",
+          "date": "2026-11-22",
+          "verifiedPurchase": true,
+          "helpfulCount": 17
+        },
+        {
+          "reviewId": "REV-036-02",
+          "userName": "Priya",
+          "rating": 4,
+          "title": "Value for money",
+          "comment": "The product looks nice and the quality is good. Happy with the purchase.",
+          "date": "2026-11-23",
+          "verifiedPurchase": true,
+          "helpfulCount": 0
+        },
+        {
+          "reviewId": "REV-036-03",
+          "userName": "Arjun",
+          "rating": 4,
+          "title": "Nice purchase",
+          "comment": "Decent product for daily use. The fit is comfortable.",
+          "date": "2026-11-24",
+          "verifiedPurchase": true,
+          "helpfulCount": 1
+        }
+      ],
+      "reviewCount": 3,
+      "id": "PL1zdAOUbwo"
+    },
+    {
+      "productName": "Product 37",
+      "brand": "Unknown",
+      "category": "womens",
+      "subCategory": "Fashion",
+      "imgUrl": "https://assets.myntassets.com/f_webp,w_133,c_limit,fl_progressive,dpr_2.0/assets/images/2026/DECEMBER/2/2e58f4f922d34b53aea80a44ba0cd7a0.png",
+      "sizes": ["S", "M", "L", "XL", "XXL"],
+      "rating": 3.7,
+      "colors": ["Black", "Beige", "Olive"],
+      "price": 949,
+      "discountPrice": 712,
+      "discount": 25,
+      "description": "Stylish fashion suitable for everyday and casual wear.",
+      "stock": 95,
+      "reviews": [
+        {
+          "reviewId": "REV-037-01",
+          "userName": "Priya",
+          "rating": 4,
+          "title": "Good product",
+          "comment": "The product looks nice and the quality is good. Happy with the purchase.",
+          "date": "2026-11-25",
+          "verifiedPurchase": true,
+          "helpfulCount": 0
+        },
+        {
+          "reviewId": "REV-037-02",
+          "userName": "Arjun",
+          "rating": 4,
+          "title": "Value for money",
+          "comment": "Decent product for daily use. The fit is comfortable.",
+          "date": "2026-11-26",
+          "verifiedPurchase": true,
+          "helpfulCount": 1
+        },
+        {
+          "reviewId": "REV-037-03",
+          "userName": "Sneha",
+          "rating": 3,
+          "title": "Nice purchase",
+          "comment": "Looks good, but the material could be a little better.",
+          "date": "2026-11-27",
+          "verifiedPurchase": true,
+          "helpfulCount": 2
+        }
+      ],
+      "reviewCount": 3,
+      "id": "OhVfsh8H-tk"
+    },
+    {
+      "productName": "Product 38",
+      "brand": "Unknown",
+      "category": "womens",
+      "subCategory": "Fashion",
+      "imgUrl": "https://assets.myntassets.com/f_webp,w_133,c_limit,fl_progressive,dpr_2.0/assets/images/2026/DECEMBER/1/554f3b2f74924de08e7d64f2251c86da.png",
+      "sizes": ["S", "M", "L", "XL", "XXL"],
+      "rating": 4,
+      "colors": ["Blue", "Black", "Grey"],
+      "price": 1099,
+      "discountPrice": 769,
+      "discount": 30,
+      "description": "Stylish fashion suitable for everyday and casual wear.",
+      "stock": 16,
+      "reviews": [
+        {
+          "reviewId": "REV-038-01",
+          "userName": "Arjun",
+          "rating": 4,
+          "title": "Good product",
+          "comment": "Decent product for daily use. The fit is comfortable.",
+          "date": "2026-11-28",
+          "verifiedPurchase": true,
+          "helpfulCount": 1
+        },
+        {
+          "reviewId": "REV-038-02",
+          "userName": "Sneha",
+          "rating": 3,
+          "title": "Value for money",
+          "comment": "Looks good, but the material could be a little better.",
+          "date": "2026-11-01",
+          "verifiedPurchase": true,
+          "helpfulCount": 2
+        },
+        {
+          "reviewId": "REV-038-03",
+          "userName": "Kiran",
+          "rating": 5,
+          "title": "Nice purchase",
+          "comment": "Nice product. The colour and overall finish are impressive.",
+          "date": "2026-11-02",
+          "verifiedPurchase": true,
+          "helpfulCount": 3
+        }
+      ],
+      "reviewCount": 3,
+      "id": "BEHoCPhF2lQ"
+    },
+    {
+      "productName": "Product 39",
+      "brand": "Unknown",
+      "category": "kids",
+      "subCategory": "Fashion",
+      "imgUrl": "https://assets.myntassets.com/f_webp,w_133,c_limit,fl_progressive,dpr_2.0/assets/images/2026/DECEMBER/1/3f11e8fae0b24c8d9c65d77e8766b89f.png",
+      "sizes": ["2-3Y", "4-5Y", "6-7Y", "8-9Y"],
+      "rating": 4.3,
+      "colors": ["Pink", "Yellow", "White"],
+      "price": 899,
+      "discountPrice": 584,
+      "discount": 35,
+      "description": "Comfortable kids' fashion for everyday wear.",
+      "stock": 23,
+      "reviews": [
+        {
+          "reviewId": "REV-039-01",
+          "userName": "Sneha",
+          "rating": 3,
+          "title": "Good product",
+          "comment": "Looks good, but the material could be a little better.",
+          "date": "2026-11-03",
+          "verifiedPurchase": true,
+          "helpfulCount": 2
+        },
+        {
+          "reviewId": "REV-039-02",
+          "userName": "Kiran",
+          "rating": 5,
+          "title": "Value for money",
+          "comment": "Nice product. The colour and overall finish are impressive.",
+          "date": "2026-11-04",
+          "verifiedPurchase": true,
+          "helpfulCount": 3
+        },
+        {
+          "reviewId": "REV-039-03",
+          "userName": "Rahul",
+          "rating": 5,
+          "title": "Nice purchase",
+          "comment": "Good quality and comfortable to wear. Worth the price.",
+          "date": "2026-11-05",
+          "verifiedPurchase": true,
+          "helpfulCount": 4
+        }
+      ],
+      "reviewCount": 3,
+      "id": "8-lRqxG4SUA"
+    },
+    {
+      "productName": "Product 40",
+      "brand": "Unknown",
+      "category": "mens",
+      "subCategory": "Fashion",
+      "imgUrl": "https://assets.myntassets.com/f_webp,w_133,c_limit,fl_progressive,dpr_2.0/assets/images/2026/DECEMBER/1/30d1d54e834f46839a4405778d75370a.png",
+      "sizes": ["S", "M", "L", "XL", "XXL"],
+      "rating": 4.7,
+      "colors": ["Maroon", "Green", "Pink"],
+      "price": 1399,
+      "discountPrice": 839,
+      "discount": 40,
+      "description": "Stylish fashion suitable for everyday and casual wear.",
+      "stock": 30,
+      "reviews": [
+        {
+          "reviewId": "REV-040-01",
+          "userName": "Kiran",
+          "rating": 5,
+          "title": "Good product",
+          "comment": "Nice product. The colour and overall finish are impressive.",
+          "date": "2026-11-06",
+          "verifiedPurchase": true,
+          "helpfulCount": 3
+        },
+        {
+          "reviewId": "REV-040-02",
+          "userName": "Rahul",
+          "rating": 5,
+          "title": "Value for money",
+          "comment": "Good quality and comfortable to wear. Worth the price.",
+          "date": "2026-11-07",
+          "verifiedPurchase": true,
+          "helpfulCount": 4
+        },
+        {
+          "reviewId": "REV-040-03",
+          "userName": "Priya",
+          "rating": 4,
+          "title": "Nice purchase",
+          "comment": "The product looks nice and the quality is good. Happy with the purchase.",
+          "date": "2026-11-08",
+          "verifiedPurchase": true,
+          "helpfulCount": 5
+        }
+      ],
+      "reviewCount": 3,
+      "id": "dHNtXgOEAl4"
+    },
+    {
+      "productName": "Product 41",
+      "brand": "Unknown",
+      "category": "womens",
+      "subCategory": "Fashion",
+      "imgUrl": "https://assets.myntassets.com/f_webp,w_133,c_limit,fl_progressive,dpr_2.0/assets/images/2026/DECEMBER/1/22fcc069ad1b42748574966171da58ee.png",
+      "sizes": ["S", "M", "L", "XL", "XXL"],
+      "rating": 4.3,
+      "colors": ["Black", "White", "Lavender"],
+      "price": 1549,
+      "discountPrice": 1239,
+      "discount": 20,
+      "description": "Stylish fashion suitable for everyday and casual wear.",
+      "stock": 37,
+      "reviews": [
+        {
+          "reviewId": "REV-041-01",
+          "userName": "Rahul",
+          "rating": 5,
+          "title": "Good product",
+          "comment": "Good quality and comfortable to wear. Worth the price.",
+          "date": "2026-11-09",
+          "verifiedPurchase": true,
+          "helpfulCount": 4
+        },
+        {
+          "reviewId": "REV-041-02",
+          "userName": "Priya",
+          "rating": 4,
+          "title": "Value for money",
+          "comment": "The product looks nice and the quality is good. Happy with the purchase.",
+          "date": "2026-11-10",
+          "verifiedPurchase": true,
+          "helpfulCount": 5
+        },
+        {
+          "reviewId": "REV-041-03",
+          "userName": "Arjun",
+          "rating": 4,
+          "title": "Nice purchase",
+          "comment": "Decent product for daily use. The fit is comfortable.",
+          "date": "2026-11-11",
+          "verifiedPurchase": true,
+          "helpfulCount": 6
+        }
+      ],
+      "reviewCount": 3,
+      "id": "8jv-2PbLY-k"
+    },
+    {
+      "productName": "Product 42",
+      "brand": "Unknown",
+      "category": "kids",
+      "subCategory": "Fashion",
+      "imgUrl": "https://assets.myntassets.com/f_webp,w_133,c_limit,fl_progressive,dpr_2.0/assets/images/2026/DECEMBER/2/c0ea4aace0224df9b12bd6daca1f9210.png",
+      "sizes": ["2-3Y", "4-5Y", "6-7Y", "8-9Y"],
+      "rating": 3.7,
+      "colors": ["Blue", "White", "Black"],
+      "price": 699,
+      "discountPrice": 524,
+      "discount": 25,
+      "description": "Comfortable kids' fashion for everyday wear.",
+      "stock": 44,
+      "reviews": [
+        {
+          "reviewId": "REV-042-01",
+          "userName": "Priya",
+          "rating": 4,
+          "title": "Good product",
+          "comment": "The product looks nice and the quality is good. Happy with the purchase.",
+          "date": "2026-11-12",
+          "verifiedPurchase": true,
+          "helpfulCount": 5
+        },
+        {
+          "reviewId": "REV-042-02",
+          "userName": "Arjun",
+          "rating": 4,
+          "title": "Value for money",
+          "comment": "Decent product for daily use. The fit is comfortable.",
+          "date": "2026-11-13",
+          "verifiedPurchase": true,
+          "helpfulCount": 6
+        },
+        {
+          "reviewId": "REV-042-03",
+          "userName": "Sneha",
+          "rating": 3,
+          "title": "Nice purchase",
+          "comment": "Looks good, but the material could be a little better.",
+          "date": "2026-11-14",
+          "verifiedPurchase": true,
+          "helpfulCount": 7
+        }
+      ],
+      "reviewCount": 3,
+      "id": "VWx9tswzmSw"
+    },
+    {
+      "productName": "Product 43",
+      "brand": "Unknown",
+      "category": "beauty",
+      "subCategory": "Beauty Products",
+      "imgUrl": "https://assets.myntassets.com/f_webp,w_133,c_limit,fl_progressive,dpr_2.0/assets/images/2026/DECEMBER/3/6d39138dba6e48e78fa238ea1d436e05.png",
+      "sizes": ["30 ml", "50 ml", "100 ml"],
+      "rating": 4,
+      "colors": ["Natural", "Rose", "Clear"],
+      "price": 799,
+      "discountPrice": 559,
+      "discount": 30,
+      "description": "Product 43 for everyday beauty and personal-care routines.",
+      "stock": 51,
+      "reviews": [
+        {
+          "reviewId": "REV-043-01",
+          "userName": "Arjun",
+          "rating": 4,
+          "title": "Good product",
+          "comment": "Decent product for daily use. The fit is comfortable.",
+          "date": "2026-11-15",
+          "verifiedPurchase": true,
+          "helpfulCount": 6
+        },
+        {
+          "reviewId": "REV-043-02",
+          "userName": "Sneha",
+          "rating": 3,
+          "title": "Value for money",
+          "comment": "Looks good, but the material could be a little better.",
+          "date": "2026-11-16",
+          "verifiedPurchase": true,
+          "helpfulCount": 7
+        },
+        {
+          "reviewId": "REV-043-03",
+          "userName": "Kiran",
+          "rating": 5,
+          "title": "Nice purchase",
+          "comment": "Nice product. The colour and overall finish are impressive.",
+          "date": "2026-11-17",
+          "verifiedPurchase": true,
+          "helpfulCount": 8
+        }
+      ],
+      "reviewCount": 3,
+      "id": "OfhP4HwN-SU"
+    },
+    {
+      "productName": "Product 44",
+      "brand": "Unknown",
+      "category": "beauty",
+      "subCategory": "Beauty Products",
+      "imgUrl": "https://assets.myntassets.com/f_webp,w_133,c_limit,fl_progressive,dpr_2.0/assets/images/2026/DECEMBER/1/83c0109a95754d1993c17aa8212437d9.png",
+      "sizes": ["30 ml", "50 ml", "100 ml"],
+      "rating": 4.3,
+      "colors": ["Natural", "Rose", "Clear"],
+      "price": 949,
+      "discountPrice": 617,
+      "discount": 35,
+      "description": "Product 44 for everyday beauty and personal-care routines.",
+      "stock": 58,
+      "reviews": [
+        {
+          "reviewId": "REV-044-01",
+          "userName": "Sneha",
+          "rating": 3,
+          "title": "Good product",
+          "comment": "Looks good, but the material could be a little better.",
+          "date": "2026-11-18",
+          "verifiedPurchase": true,
+          "helpfulCount": 7
+        },
+        {
+          "reviewId": "REV-044-02",
+          "userName": "Kiran",
+          "rating": 5,
+          "title": "Value for money",
+          "comment": "Nice product. The colour and overall finish are impressive.",
+          "date": "2026-11-19",
+          "verifiedPurchase": true,
+          "helpfulCount": 8
+        },
+        {
+          "reviewId": "REV-044-03",
+          "userName": "Rahul",
+          "rating": 5,
+          "title": "Nice purchase",
+          "comment": "Good quality and comfortable to wear. Worth the price.",
+          "date": "2026-11-20",
+          "verifiedPurchase": true,
+          "helpfulCount": 9
+        }
+      ],
+      "reviewCount": 3,
+      "id": "5vxG7lQik9A"
+    }
+  ],
+  "cart": [
+    {
+      "productName": "Men T-Shirts",
+      "brand": "Unknown",
+      "category": "mens",
+      "subCategory": "T-Shirts",
+      "imgUrl": "https://constant.myntassets.com/pwa/assets/img/b2d6cb61-2796-46ba-b813-bf723c8fc27e1559216808945-Men-category-cards_01_tshirts.jpg",
+      "sizes": ["S", "M", "L", "XL", "XXL"],
+      "rating": 4.3,
+      "colors": ["Black", "White", "Navy Blue"],
+      "price": 799,
+      "discountPrice": 639,
+      "discount": 20,
+      "description": "Stylish t-shirts suitable for everyday and casual wear.",
+      "stock": 15,
+      "reviews": [
+        {
+          "reviewId": "REV-001-01",
+          "userName": "Rahul",
+          "rating": 5,
+          "title": "Good product",
+          "comment": "Good quality and comfortable to wear. Worth the price.",
+          "date": "2026-11-01",
+          "verifiedPurchase": true,
+          "helpfulCount": 0
+        },
+        {
+          "reviewId": "REV-001-02",
+          "userName": "Priya",
+          "rating": 4,
+          "title": "Value for money",
+          "comment": "The product looks nice and the quality is good. Happy with the purchase.",
+          "date": "2026-11-02",
+          "verifiedPurchase": true,
+          "helpfulCount": 1
+        },
+        {
+          "reviewId": "REV-001-03",
+          "userName": "Arjun",
+          "rating": 4,
+          "title": "Nice purchase",
+          "comment": "Decent product for daily use. The fit is comfortable.",
+          "date": "2026-11-03",
+          "verifiedPurchase": true,
+          "helpfulCount": 2
+        }
+      ],
+      "reviewCount": 3,
+      "id": "T8gDSyGqO-w"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
